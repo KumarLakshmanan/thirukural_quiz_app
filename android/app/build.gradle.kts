@@ -1,3 +1,5 @@
+@file:Suppress("DEPRECATION", "DEPRECATION_ERROR")
+
 import java.util.Properties
 
 plugins {
@@ -9,8 +11,8 @@ plugins {
 
 android {
     namespace = "com.thirukural.kathaigal"
-    compileSdk = flutter.compileSdkVersion
-    ndkVersion = "27.0.12077973" // Use the highest Android NDK version
+    compileSdk = 37
+    ndkVersion = flutter.ndkVersion // Use the highest Android NDK version
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -24,7 +26,7 @@ android {
     defaultConfig {
         applicationId = "com.thirukural.kathaigal"
         minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
+        targetSdk = 37
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
